@@ -15,6 +15,7 @@ extra:
   icons:
     - fa-brands fa-linux
     - ion-funnel
+  note: Accepted at ACNS 2027
 ---
 
 Restricting the system calls available to applications shrinks the kernel's

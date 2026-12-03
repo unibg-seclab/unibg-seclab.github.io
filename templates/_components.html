@@ -23,7 +23,7 @@
           <i>In {{ tags.booktitle | replace(from="Proceedings", to="Proc.") }},</i>
           <i>{{ tags.location }}, {{ tags.month }} {% if tags.day %}{{ tags.day }}, {% endif %}{{ tags.year }}</i>
         {% elif type == "article" %}
-          <i>In {{ tags.journal }}</i><br />
+          <i>In {{ tags.journal | replace(from="\\", to="") }}</i><br />
           <i>{{ tags.month }} {{ tags.day }}, {{ tags.year }}</i>
         {% elif type == "incollection" %}
           <i>{{ tags.booktitle }}, {{ tags.editor }} (eds.), {{ tags.publisher }}</i>
